@@ -2,8 +2,8 @@
   "name": "جسمي — متابعة الجسم",
   "short_name": "جسمي",
   "description": "تطبيق خاص لمتابعة قياسات الجسم أسبوعيًا",
-  "start_url": "/body-tracker-web/",
-  "scope": "/body-tracker-web/",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#070b09",
@@ -11,23 +11,8 @@
   "dir": "rtl",
   "lang": "ar",
   "icons": [
-    {
-      "src": "/body-tracker-web/icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/body-tracker-web/icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/body-tracker-web/icons/icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
